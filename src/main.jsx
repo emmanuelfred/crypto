@@ -6,6 +6,13 @@ import "@fontsource-variable/dm-sans";
 import "./index.css";
 import App from "./App";
 
+// Lets the site be installed like an app. Only in the built version.
+if ("serviceWorker" in navigator && import.meta.env.PROD) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch(() => {});
+  });
+}
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <BrowserRouter

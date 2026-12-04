@@ -6,6 +6,7 @@ import { useAuth } from "@/context/AuthContext";
 import { cash } from "../format";
 import { Button, Card } from "../ui";
 import AccountSecurity from "../AccountSecurity";
+import InstallApp from "../InstallApp";
 
 export default function Account() {
   const { user, logout } = useAuth();
@@ -71,6 +72,7 @@ export default function Account() {
         </Card>
       </div>
       <div className="space-y-4">
+        <InstallApp />
         <AccountSecurity />
         <Card title="Help">
           <div className="flex flex-wrap gap-2">
