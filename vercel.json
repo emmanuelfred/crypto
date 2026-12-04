@@ -4,7 +4,7 @@
     { "source": "/manifest.webmanifest", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
   ],
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR-SERVER-NAME.onrender.com/api/:path*" },
+    { "source": "/api/:path*", "destination": "https://crypgo.dailycash9ja.com/api/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
